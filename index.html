@@ -1,0 +1,715 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Eason · imnzak — 独立开发者与产品矩阵</title>
+  <meta name="description" content="Eason（EasonTechno / EasonZYC）的个人主页与产品矩阵：ZakChat、ZakTodo、ZakMusic、LinkerFrame、USACO AKer、USACO Cert。把复杂的系统，做成简单的日常。">
+  <meta name="author" content="Eason">
+  <meta name="theme-color" content="#f2efe6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0f0d" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://imnzak.cn/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="imnzak">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:url" content="https://imnzak.cn/">
+  <meta property="og:title" content="Eason · imnzak — 把复杂的系统，做成简单的日常。">
+  <meta property="og:description" content="独立开发者 Eason 的个人主页与产品矩阵：从日常 App 到开发者工具与竞赛生态。">
+  <meta property="og:image" content="https://imnzak.cn/assets/og-image.png?v=20261227">
+  <meta property="og:image:alt" content="Eason · imnzak — 把复杂的系统，做成简单的日常。">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Eason · imnzak — 把复杂的系统，做成简单的日常。">
+  <meta name="twitter:description" content="独立开发者 Eason 的个人主页与产品矩阵：ZakChat、ZakTodo、ZakMusic、LinkerFrame、USACO AKer、USACO Cert。">
+  <meta name="twitter:image" content="https://imnzak.cn/assets/og-image.png?v=20261227">
+
+  <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon-64.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=20261227">
+  <link rel="stylesheet" href="/hero.css?v=20261227">
+  <script src="/theme-init.js?v=20261227"></script>
+  <script src="/script.js?v=20261227" defer></script>
+  <script type="module" src="/scene.js?v=20261227"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://imnzak.cn/#person",
+        "name": "Eason",
+        "alternateName": ["EasonTechno", "EasonZYC"],
+        "url": "https://imnzak.cn/",
+        "email": "mailto:2012952041@qq.com",
+        "jobTitle": "独立开发者",
+        "sameAs": ["https://github.com/EasonTechno", "https://gitee.com/EasonZYC"],
+        "knowsAbout": ["Android", "Rust", "TypeScript", "Developer Tools", "USACO"]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://imnzak.cn/#products",
+        "name": "Eason 产品矩阵",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "ZakChat",
+              "applicationCategory": "CommunicationApplication",
+              "operatingSystem": "Android",
+              "description": "独立即时通讯客户端：mochi-compose + Rust 服务端 + 虚拟联系人。已上线 0.1.2。",
+              "url": "https://github.com/EasonTechno/ZakChat"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "ZakMusic",
+              "applicationCategory": "MusicApplication",
+              "operatingSystem": "Android",
+              "description": "mochi 界面与 Bilibili 音乐源的音乐 App，开发中。",
+              "url": "https://github.com/EasonTechno/ZakMusic"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "ZakTodo",
+              "applicationCategory": "ProductivityApplication",
+              "operatingSystem": "Android, Desktop",
+              "description": "用 mochi-compose 全面重做的全功能待办，开发中。",
+              "url": "https://github.com/EasonTechno/ZakTodo"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "LinkerFrame",
+              "applicationCategory": "DeveloperApplication",
+              "operatingSystem": "Web",
+              "description": "写一次后端页面逻辑，编译出多端 UI，设计令牌不丢失。Early preview。",
+              "url": "https://github.com/EasonTechno/LinkerFrame"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "USACO AKer",
+              "applicationCategory": "DeveloperApplication",
+              "operatingSystem": "Desktop",
+              "description": "Freebuff 风格的 USACO 竞赛 IDE 与桌面工作台，开发中。",
+              "url": "https://github.com/EasonTechno/USACO-AKer"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "USACO Cert",
+              "applicationCategory": "EducationalApplication",
+              "operatingSystem": "Web",
+              "description": "面向中文用户的 USACO 成绩纪念证书申请与验证站点，非官方。",
+              "url": "https://cert.imnzak.cn/"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14m0 0-5-5m5 5 5-5"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.18-1.49 3.14-1.18 3.14-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.25 5.69.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="3"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 11.5a7.5 7.5 0 0 1-8 7.5 8.8 8.8 0 0 1-3.4-.7L4 20l1.3-3.8A7.2 7.2 0 0 1 4 11.5 7.5 7.5 0 0 1 12 4a7.5 7.5 0 0 1 8 7.5Z"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></symbol>
+    <symbol id="i-todo" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/><path d="m3 17 9 5 9-5"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><path d="m5 8 4 4-4 4"/><path d="M12 16h7"/></symbol>
+    <symbol id="i-cert" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="m9 13-1 8 4-2 4 2-1-8"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2c.8 5.5 3.7 8.4 9.2 9.2-5.5.8-8.4 3.7-9.2 9.2-.8-5.5-3.7-8.4-9.2-9.2C8.3 10.4 11.2 7.5 12 2Z"/></symbol>
+  </svg>
+
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="imnzak — 回到首页">
+        <img class="brand-mark" src="/assets/avatar.jpg" alt="" width="34" height="34">
+        <span class="brand-name">imnzak</span>
+        <span class="brand-sub">Eason</span>
+      </a>
+
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#products">产品</a>
+        <a href="#stack">矩阵</a>
+        <a href="#about">关于</a>
+        <a href="#contact">联系</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="切换到暗色模式">
+          <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"></use></svg>
+          <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"></use></svg>
+        </button>
+        <a class="btn btn-sm btn-ink header-github" href="https://github.com/EasonTechno" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>
+          <span>GitHub</span>
+        </a>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav aria-label="移动端导航">
+        <a href="#products"><span>01</span>产品矩阵</a>
+        <a href="#stack"><span>02</span>系统图</a>
+        <a href="#about"><span>03</span>关于 Eason</a>
+        <a href="#contact"><span>04</span>联系</a>
+      </nav>
+      <div class="mobile-menu-foot">
+        <a href="https://github.com/EasonTechno" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://gitee.com/EasonZYC" target="_blank" rel="noopener noreferrer">Gitee ↗</a>
+        <a href="mailto:2012952041@qq.com">Email ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="stage-hero" id="top" aria-label="IMNZAK 产品档案">
+      <div class="stage-canvas-wrap">
+        <canvas id="stage-canvas" aria-hidden="true"></canvas>
+        <div class="stage-fallback" aria-label="产品列表">
+          <a href="#zakchat"><img src="/assets/icons/zakchat.png" alt="" width="34" height="34">ZakChat</a>
+          <a href="#zakmusic"><img src="/assets/icons/zakmusic.png" alt="" width="34" height="34">ZakMusic</a>
+          <a href="#zaktodo"><img src="/assets/icons/zaktodo.svg" alt="" width="34" height="34">ZakTodo</a>
+          <a href="#linkerframe"><img src="/assets/icons/linkerframe.svg" alt="" width="34" height="34">LinkerFrame</a>
+          <a href="#usaco-aker"><img src="/assets/icons/usaco-aker.png" alt="" width="34" height="34">USACO AKer</a>
+          <a href="#usaco-cert"><img src="/assets/icons/usaco-cert.png" alt="" width="34" height="34">USACO Cert</a>
+        </div>
+        <div class="stage-loader" id="stage-loader" aria-hidden="true"><span class="loader-line"></span>INITIALIZING ARCHIVE / 06</div>
+      </div>
+
+      <div class="stage-hud">
+        <div class="stage-topline">
+          <span class="hud-id"><i class="hud-dot"></i>IMNZAK · PRODUCT ARCHIVE</span>
+          <span class="hud-meta">SYS 06 / 2026 · EASON / EASONTECHNO</span>
+        </div>
+
+        <div class="stage-main">
+          <div class="stage-copy">
+            <p class="eyebrow">EASON · INDEPENDENT DEVELOPER</p>
+            <h1 class="stage-title">把复杂的系统，<span class="serif">做成简单的日常<span class="dot">。</span></span></h1>
+            <p class="stage-sub">Eason（EasonTechno / EasonZYC），独立开发者。<span class="stage-stack">Kotlin · Rust · TypeScript</span></p>
+            <div class="stage-actions">
+              <a class="btn btn-ink" href="#products">产品矩阵 <svg class="icon" aria-hidden="true"><use href="#i-down"></use></svg></a>
+              <a class="btn btn-ghost" href="https://github.com/EasonTechno" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg> GitHub <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            </div>
+          </div>
+
+          <aside class="stage-panel" id="stage-panel" role="tabpanel" aria-labelledby="stage-tab-0" aria-live="polite">
+            <div class="panel-top"><span class="mono-label">SELECTED FILE</span><span class="panel-count"><b id="stage-index">01</b> / 06</span></div>
+            <div class="panel-title-row">
+              <img class="panel-icon" id="stage-icon" src="/assets/icons/zakchat.png" alt="ZakChat 图标" width="48" height="48">
+              <div><span class="panel-kicker" id="stage-kicker">USER · ANDROID</span><h2 id="stage-name">ZakChat</h2></div>
+            </div>
+            <div class="panel-status" id="stage-status" data-state="live">LIVE · 0.1.2</div>
+            <ul class="panel-chips" id="stage-chips" aria-label="技术栈"><li>Android</li><li>mochi-compose</li><li>Rust</li><li>WebSocket</li></ul>
+            <div class="panel-actions">
+              <a class="panel-link primary" id="stage-primary" href="https://github.com/EasonTechno/ZakChat" target="_blank" rel="noopener noreferrer">GitHub / Android <span class="arrow-glyph" aria-hidden="true">↗</span></a>
+              <a class="panel-link" id="stage-secondary" href="https://82.156.99.214/healthz" target="_blank" rel="noopener noreferrer">服务状态 <span class="arrow-glyph" aria-hidden="true">↗</span></a>
+            </div>
+          </aside>
+        </div>
+
+        <div class="stage-bottom">
+          <div class="stage-selector" role="tablist" aria-label="选择产品">
+            <button class="stage-tab is-active" id="stage-tab-0" type="button" role="tab" aria-selected="true" aria-controls="stage-panel" tabindex="0" data-product="0"><span class="tab-no">01</span><img src="/assets/icons/zakchat.png" alt="" width="22" height="22"><span class="tab-name">ZakChat</span><i class="tab-state is-live" aria-hidden="true"></i></button>
+            <button class="stage-tab" id="stage-tab-1" type="button" role="tab" aria-selected="false" aria-controls="stage-panel" tabindex="-1" data-product="1"><span class="tab-no">02</span><img src="/assets/icons/zakmusic.png" alt="" width="22" height="22"><span class="tab-name">ZakMusic</span><i class="tab-state is-building" aria-hidden="true"></i></button>
+            <button class="stage-tab" id="stage-tab-2" type="button" role="tab" aria-selected="false" aria-controls="stage-panel" tabindex="-1" data-product="2"><span class="tab-no">03</span><img src="/assets/icons/zaktodo.svg" alt="" width="22" height="22"><span class="tab-name">ZakTodo</span><i class="tab-state is-building" aria-hidden="true"></i></button>
+            <button class="stage-tab" id="stage-tab-3" type="button" role="tab" aria-selected="false" aria-controls="stage-panel" tabindex="-1" data-product="3"><span class="tab-no">04</span><img src="/assets/icons/linkerframe.svg" alt="" width="22" height="22"><span class="tab-name">LinkerFrame</span><i class="tab-state is-preview" aria-hidden="true"></i></button>
+            <button class="stage-tab" id="stage-tab-4" type="button" role="tab" aria-selected="false" aria-controls="stage-panel" tabindex="-1" data-product="4"><span class="tab-no">05</span><img src="/assets/icons/usaco-aker.png" alt="" width="22" height="22"><span class="tab-name">USACO AKer</span><i class="tab-state is-building" aria-hidden="true"></i></button>
+            <button class="stage-tab" id="stage-tab-5" type="button" role="tab" aria-selected="false" aria-controls="stage-panel" tabindex="-1" data-product="5"><span class="tab-no">06</span><img src="/assets/icons/usaco-cert.png" alt="" width="22" height="22"><span class="tab-name">USACO Cert</span><i class="tab-state is-live" aria-hidden="true"></i></button>
+          </div>
+          <div class="stage-hint" aria-hidden="true"><span>DRAG TO ROTATE</span><span class="hint-line"></span><span>SCROLL</span></div>
+        </div>
+      </div>
+
+      <div class="stage-frame" aria-hidden="true"><i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i></div>
+      <div class="stage-side-label left" aria-hidden="true">IMNZAK.CN / ARCHIVE BAY</div>
+      <div class="stage-side-label right" aria-hidden="true">PRODUCT MATRIX / 06 FILES</div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-index reveal">01 / PRODUCTS</p>
+            <h2 class="section-title reveal">产品<span class="serif title-serif">Products.</span></h2>
+          </div>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="按层级筛选产品">
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">全部 <span class="count">06</span></button>
+          <button class="filter-btn" type="button" data-filter="user" aria-pressed="false">用户级 <span class="count">03</span></button>
+          <button class="filter-btn" type="button" data-filter="dev" aria-pressed="false">开发者级 <span class="count">01</span></button>
+          <button class="filter-btn" type="button" data-filter="compete" aria-pressed="false">竞赛生态 <span class="count">02</span></button>
+          <span class="filter-hint" id="filter-count" aria-live="polite">显示全部 6 件</span>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+          <!-- ZakChat -->
+          <article class="product-card span-7 layer-user reveal" id="zakchat" data-layer="user">
+            <div class="card-top">
+              <span class="card-index">01</span>
+              <span class="card-layer">用户级 · USER</span>
+              <span class="status status-live"><i class="dot"></i>LIVE · 0.1.2</span>
+            </div>
+            <div class="product-visual visual-chat has-shot">
+              <span class="visual-tag">ANDROID · MOCHI-COMPOSE</span>
+              <div class="real-shot phone-shot"><img src="/assets/products/zakchat-home.webp" alt="ZakChat 应用截图" loading="lazy" width="540" height="1200"></div>
+              <div class="chat-halo" aria-hidden="true"></div>
+              <div class="phone phone-back" aria-hidden="true"></div>
+              <div class="phone phone-front" aria-hidden="true">
+                <span class="phone-notch"></span>
+                <div class="phone-screen">
+                  <div class="pc-head">
+                    <span class="pc-mark">Z</span>
+                    <span class="pc-title"><i></i><i></i></span>
+                    <span class="pc-ver">0.1.2</span>
+                  </div>
+                  <div class="pc-row"><span class="pc-avatar a1"></span><span class="pc-lines"><i></i><i></i></span><span class="pc-dot"></span></div>
+                  <div class="pc-row"><span class="pc-avatar a2"></span><span class="pc-lines"><i></i><i></i></span><span class="pc-dot"></span></div>
+                  <div class="pc-row"><span class="pc-avatar a3"></span><span class="pc-lines"><i></i><i></i></span><span class="pc-dot"></span></div>
+                  <div class="pc-bubbles"><i class="pb-1"></i><i class="pb-2"></i><i class="pb-3"></i></div>
+                  <div class="pc-tabbar"><i class="on"></i><i></i><i></i><i></i></div>
+                </div>
+              </div>
+              <span class="float-chip chip-a"><i class="chip-dot"></i>mochi-compose</span>
+              <span class="float-chip chip-b">RUST CORE</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <img class="product-logo" src="/assets/icons/zakchat.png" alt="" width="44" height="44" loading="lazy">
+                <h3>ZakChat</h3>
+              </div>
+              <ul class="chips" aria-label="技术栈">
+                <li>Android</li><li>mochi-compose</li><li>Rust</li><li>WebSocket</li><li>Virtual contacts</li>
+              </ul>
+              <div class="card-links">
+                <a class="card-cta" href="https://github.com/EasonTechno/ZakChat" target="_blank" rel="noopener noreferrer">GitHub / Android <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+                <a class="link-arrow" href="https://82.156.99.214/healthz" target="_blank" rel="noopener noreferrer"><span class="live-pip"></span>服务状态 <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+                <span class="card-note">82.156.99.214</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- ZakMusic -->
+          <article class="product-card span-5 layer-user reveal delay-1" id="zakmusic" data-layer="user">
+            <div class="card-top">
+              <span class="card-index">02</span>
+              <span class="card-layer">用户级 · USER</span>
+              <span class="status status-building"><i class="dot"></i>BUILDING</span>
+            </div>
+            <div class="product-visual visual-music has-shot">
+              <span class="visual-tag">ANDROID · MOCHI</span>
+              <div class="real-shot phone-shot"><img src="/assets/products/zakmusic-player.webp" alt="ZakMusic 播放器截图" loading="lazy" width="540" height="1200"></div>
+              <div class="music-halo" aria-hidden="true"></div>
+              <div class="album-art" aria-hidden="true">
+                <div class="vinyl"><span>Z</span></div>
+                <div class="album-cover"><span class="album-letter">Z</span><small>ZakMusic</small></div>
+              </div>
+              <div class="music-player" aria-hidden="true">
+                <div class="mp-top"><span class="mp-title"><i></i></span><span class="mp-time">00:00</span></div>
+                <div class="waveform" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <div class="mp-controls"><span class="mp-prev"></span><span class="mp-play"></span><span class="mp-next"></span></div>
+              </div>
+              <span class="float-chip chip-music">BILIBILI SOURCE</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <img class="product-logo" src="/assets/icons/zakmusic.png" alt="" width="44" height="44" loading="lazy">
+                <h3>ZakMusic</h3>
+              </div>
+              <ul class="chips" aria-label="技术栈">
+                <li>Android</li><li>mochi-compose</li><li>Bilibili source</li>
+              </ul>
+              <div class="card-links">
+                <a class="link-arrow primary" href="https://github.com/EasonTechno/ZakMusic" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>GitHub <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ZakTodo -->
+          <article class="product-card span-5 layer-user reveal" id="zaktodo" data-layer="user">
+            <div class="card-top">
+              <span class="card-index">03</span>
+              <span class="card-layer">用户级 · USER</span>
+              <span class="status status-building"><i class="dot"></i>BUILDING</span>
+            </div>
+            <div class="product-visual visual-todo has-shot">
+              <span class="visual-tag">ANDROID + DESKTOP</span>
+              <div class="real-shot window-shot"><img src="/assets/products/zaktodo-web.webp" alt="ZakTodo 界面截图" loading="lazy" width="1200" height="750"></div>
+              <div class="todo-card" aria-hidden="true">
+                <div class="td-head">
+                  <div><span class="td-kicker">TODAY</span><span class="td-title"><i></i></span></div>
+                  <div class="td-ring"><span>3/4</span></div>
+                </div>
+                <div class="td-week"><span>M</span><span>T</span><span class="on">W</span><span>T</span><span>F</span><span>S</span><span>S</span></div>
+                <div class="td-list">
+                  <div class="td-item done"><span class="td-check"></span><span class="td-lines"><i></i><i></i></span><span class="td-tag t-purple"></span></div>
+                  <div class="td-item"><span class="td-check"></span><span class="td-lines"><i></i><i></i></span><span class="td-tag t-blue"></span></div>
+                  <div class="td-item"><span class="td-check"></span><span class="td-lines"><i></i><i></i></span><span class="td-tag t-orange"></span></div>
+                  <div class="td-item done"><span class="td-check"></span><span class="td-lines"><i></i><i></i></span><span class="td-tag t-green"></span></div>
+                </div>
+                <div class="td-input"><span class="td-plus">+</span><span class="td-placeholder"></span><span class="td-add"></span></div>
+              </div>
+              <span class="float-chip chip-todo"><i class="chip-dot"></i>SYNC</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <img class="product-logo" src="/assets/icons/zaktodo.svg" alt="" width="44" height="44" loading="lazy">
+                <h3>ZakTodo</h3>
+              </div>
+              <ul class="chips" aria-label="技术栈">
+                <li>Android</li><li>Desktop</li><li>mochi-compose</li><li>Sync</li>
+              </ul>
+              <div class="card-links">
+                <a class="link-arrow primary" href="https://github.com/EasonTechno/ZakTodo" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>GitHub <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- LinkerFrame -->
+          <article class="product-card span-7 layer-dev reveal delay-1" id="linkerframe" data-layer="dev">
+            <div class="card-top">
+              <span class="card-index">04</span>
+              <span class="card-layer">开发者级 · DEVELOPER</span>
+              <span class="status status-preview"><i class="dot"></i>EARLY PREVIEW</span>
+            </div>
+            <div class="product-visual visual-linker has-shot">
+              <span class="visual-tag">IR · LANGUAGE-NEUTRAL</span>
+              <div class="real-shot window-shot"><img src="/assets/products/linkerframe-site.webp" alt="LinkerFrame 官网截图" loading="lazy" width="1200" height="750"></div>
+              <div class="lf-pane lf-code" aria-hidden="true">
+                <div class="lf-pane-head"><i></i><i></i><i></i><small>page.ts</small></div>
+                <div class="lf-code-lines">
+                  <span class="lc lc-1"></span><span class="lc lc-2"></span><span class="lc lc-3"></span>
+                  <span class="lc lc-4"></span><span class="lc lc-5"></span><span class="lc lc-6"></span>
+                  <span class="lc lc-7"></span><span class="lc lc-8"></span>
+                </div>
+                <span class="lf-file">backend logic</span>
+              </div>
+              <div class="lf-core" aria-hidden="true">
+                <span class="lf-ring"></span>
+                <b>IR</b>
+                <small>CORE</small>
+              </div>
+              <div class="lf-pane lf-targets" aria-hidden="true">
+                <div class="lf-pane-head"><small>outputs</small></div>
+                <span class="lf-target t-react">React</span>
+                <span class="lf-target t-vue">Vue</span>
+                <span class="lf-target t-flutter">Flutter</span>
+                <div class="lf-swatches"><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="lf-wire wire-left" aria-hidden="true"></div>
+              <div class="lf-wire wire-right" aria-hidden="true"></div>
+              <span class="lf-caption">write once → compile anywhere</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <img class="product-logo" src="/assets/icons/linkerframe.svg" alt="" width="44" height="44" loading="lazy">
+                <h3>LinkerFrame</h3>
+              </div>
+              <ul class="chips" aria-label="技术栈">
+                <li>TypeScript</li><li>Go</li><li>Rust</li><li>React</li><li>Vue</li><li>Flutter</li><li>DTCG tokens</li>
+              </ul>
+              <div class="card-links">
+                <a class="card-cta" href="https://github.com/EasonTechno/LinkerFrame" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>GitHub <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+                <a class="link-arrow" href="https://github.com/EasonTechno/LinkerFrame/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener noreferrer">架构文档 <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- USACO AKer -->
+          <article class="product-card span-7 layer-compete reveal" id="usaco-aker" data-layer="compete">
+            <div class="card-top">
+              <span class="card-index">05</span>
+              <span class="card-layer">竞赛生态 · COMPETE</span>
+              <span class="status status-building"><i class="dot"></i>BUILDING</span>
+            </div>
+            <div class="product-visual visual-aker has-shot">
+              <span class="visual-tag">DESKTOP · C++17</span>
+              <div class="real-shot window-shot"><img src="/assets/products/usaco-aker.webp" alt="USACO AKer 界面截图" loading="lazy" width="1200" height="723"></div>
+              <div class="aker-window" aria-hidden="true">
+                <div class="aker-bar">
+                  <span class="traffic"><i></i><i></i><i></i></span>
+                  <span class="aker-title">USACO AKer</span>
+                  <span class="aker-state"><i></i>LOCAL</span>
+                </div>
+                <div class="aker-body">
+                  <aside class="aker-side">
+                    <span class="side-kicker">WORKSPACE</span>
+                    <span class="side-item is-on"><i></i></span>
+                    <span class="side-item"><i></i></span>
+                    <span class="side-item"><i></i></span>
+                    <span class="side-item"><i></i></span>
+                    <span class="side-kicker">REVIEW</span>
+                    <span class="side-item"><i></i></span>
+                    <span class="side-item"><i></i></span>
+                  </aside>
+                  <main class="aker-editor">
+                    <div class="ed-tab"><span>sol.cpp</span><i>●</i></div>
+                    <ol class="ed-code">
+                      <li><span class="c-kw">#include</span> <span class="c-str">&lt;bits/stdc++.h&gt;</span></li>
+                      <li><span class="c-kw">using</span> <span class="c-kw">namespace</span> std;</li>
+                      <li><span class="c-kw">int</span> <span class="c-fn">main</span>() {</li>
+                      <li>  ios::sync_with_stdio(<span class="c-num">false</span>);</li>
+                      <li>  cin.tie(<span class="c-num">nullptr</span>);</li>
+                      <li>  <span class="c-kw">return</span> <span class="c-num">0</span>;</li>
+                      <li>}</li>
+                    </ol>
+                  </main>
+                  <aside class="aker-right">
+                    <div class="case-card"><span class="case-dot"></span><span class="case-name">sample 1</span><b class="ac">AC</b></div>
+                    <div class="case-card"><span class="case-dot"></span><span class="case-name">sample 2</span><b class="ac">AC</b></div>
+                    <div class="case-card"><span class="case-dot"></span><span class="case-name">stress</span><b class="ac">OK</b></div>
+                    <div class="ai-card"><span class="ai-spark">✦</span><div class="ai-lines"><i></i><i></i><i></i></div></div>
+                  </aside>
+                </div>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <img class="product-logo" src="/assets/icons/usaco-aker.png" alt="" width="44" height="44" loading="lazy">
+                <h3>USACO AKer</h3>
+              </div>
+              <ul class="chips" aria-label="技术栈">
+                <li>Desktop</li><li>Electron</li><li>React</li><li>C++17</li><li>SQLite</li>
+              </ul>
+              <div class="card-links">
+                <a class="link-arrow primary" href="https://github.com/EasonTechno/USACO-AKer" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>GitHub <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- USACO Cert -->
+          <article class="product-card span-5 layer-compete reveal delay-1" id="usaco-cert" data-layer="compete">
+            <div class="card-top">
+              <span class="card-index">06</span>
+              <span class="card-layer">竞赛生态 · COMPETE</span>
+              <span class="status status-live"><i class="dot"></i>LIVE · 非官方</span>
+            </div>
+            <div class="product-visual visual-cert has-shot">
+              <span class="visual-tag">CERT.IMNZAK.CN</span>
+              <div class="real-shot window-shot"><img src="/assets/products/usaco-cert.webp" alt="USACO Cert 网站截图" loading="lazy" width="1200" height="750"></div>
+              <div class="cert-halo" aria-hidden="true"></div>
+              <div class="cert-card" aria-hidden="true">
+                <div class="cert-top"><span class="cert-brand">USACO <b>CERT</b></span><span class="cert-specimen">SPECIMEN</span></div>
+                <div class="cert-heading"><span class="serif">Certificate</span><small>OF ACHIEVEMENT</small></div>
+                <div class="cert-line w-60"></div>
+                <div class="cert-line w-40"></div>
+                <div class="cert-seal"><span>USACO<br><b>CERT</b></span></div>
+                <div class="cert-foot"><span class="cert-verified"><i></i>VERIFIED</span><span>纪念证书 · 非官方</span></div>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <img class="product-logo" src="/assets/icons/usaco-cert.png" alt="" width="44" height="44" loading="lazy">
+                <h3>USACO Cert</h3>
+              </div>
+              <ul class="chips" aria-label="技术栈">
+                <li>Web</li><li>React</li><li>Vite</li><li>Express</li>
+              </ul>
+              <div class="card-links">
+                <a class="card-cta" href="https://cert.imnzak.cn/" target="_blank" rel="noopener noreferrer">cert.imnzak.cn <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+                <a class="link-arrow" href="https://github.com/EasonTechno/USACO-Cert" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>GitHub <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section stack-section" id="stack">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-index reveal">02 / STACK</p>
+            <h2 class="section-title reveal">系统图<span class="serif title-serif">The stack.</span></h2>
+          </div>
+        </div>
+
+        <div class="stack-board reveal" aria-label="产品矩阵系统图">
+          <div class="stack-board-head">
+            <span class="mono-label">SYSTEM MAP / 2026</span>
+            <span class="mono-label">3 LAYERS · 6 PRODUCTS · 1 SUBSTRATE</span>
+          </div>
+
+          <div class="stack-layer stack-layer-user">
+            <div class="stack-meta">
+              <span class="stack-no">01</span>
+              <h3>日常 <small>Daily</small></h3>
+              <span class="stack-tag">mochi-compose</span>
+            </div>
+            <div class="stack-stage">
+              <a class="stack-app" href="#zakchat"><span class="sa-top"><img class="sa-icon" src="/assets/icons/zakchat.png" alt="" width="24" height="24"><i class="dot dot-live"></i>ZakChat</span><small>LIVE · 0.1.2</small><span class="sa-arrow" aria-hidden="true">↗</span></a>
+              <a class="stack-app" href="#zaktodo"><span class="sa-top"><img class="sa-icon" src="/assets/icons/zaktodo.svg" alt="" width="24" height="24"><i class="dot dot-soon"></i>ZakTodo</span><small>BUILDING</small><span class="sa-arrow" aria-hidden="true">↗</span></a>
+              <a class="stack-app" href="#zakmusic"><span class="sa-top"><img class="sa-icon" src="/assets/icons/zakmusic.png" alt="" width="24" height="24"><i class="dot dot-soon"></i>ZakMusic</span><small>BUILDING</small><span class="sa-arrow" aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+
+          <div class="stack-rail" aria-hidden="true"></div>
+
+          <div class="stack-layer stack-layer-dev">
+            <div class="stack-meta">
+              <span class="stack-no">02</span>
+              <h3>开发者级 <small>Developer</small></h3>
+              <span class="stack-tag">IR · DTCG</span>
+            </div>
+            <div class="stack-stage stack-pipeline">
+              <div class="pipe-node"><small>INPUT</small><b>Backend logic</b><span>TS · Go · Rust</span></div>
+              <span class="pipe-arrow" aria-hidden="true">→</span>
+              <div class="pipe-node pipe-core"><small>COMPILER</small><b>Page IR</b><span>DTCG tokens</span></div>
+              <span class="pipe-arrow" aria-hidden="true">→</span>
+              <div class="pipe-node"><small>OUTPUT</small><b>Renderers</b><span>React · Vue · Flutter</span></div>
+            </div>
+          </div>
+
+          <div class="stack-rail" aria-hidden="true"></div>
+
+          <div class="stack-layer stack-layer-compete">
+            <div class="stack-meta">
+              <span class="stack-no">03</span>
+              <h3>竞赛生态 <small>Compete</small></h3>
+              <span class="stack-tag">USACO</span>
+            </div>
+            <div class="stack-stage stack-pipeline stack-pipeline-2">
+              <div class="pipe-node"><small>DESKTOP</small><b>USACO AKer</b><span>C++17 · SQLite</span></div>
+              <span class="pipe-arrow" aria-hidden="true">→</span>
+              <div class="pipe-node"><small>WEB · 非官方</small><b>USACO Cert</b><span>React · Express</span></div>
+            </div>
+          </div>
+
+          <div class="stack-base">
+            <span class="mono-label">SHARED SUBSTRATE</span>
+            <div class="stack-base-items">
+              <span>mochi-compose</span><span>Rust</span><span>Kotlin / Compose</span><span>TypeScript</span><span>Electron</span><span>SQLite / Postgres</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-intro">
+          <p class="section-index reveal">03 / ABOUT</p>
+          <h2 class="section-title reveal">关于<span class="serif title-serif">Eason.</span></h2>
+          <div class="about-portrait reveal">
+            <div class="portrait-frame">
+              <img src="/assets/avatar.jpg" alt="Eason 的像素风格头像" width="300" height="300" loading="lazy" decoding="async">
+            </div>
+            <div class="portrait-meta">
+              <span class="portrait-name">Eason</span>
+              <span class="portrait-aka">EasonTechno · EasonZYC</span>
+              <span class="portrait-tag">Pixel self-portrait</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <p class="about-lead reveal">Eason，独立开发者。</p>
+          <p class="reveal">EasonTechno / EasonZYC。Kotlin · Rust · TypeScript · C++。</p>
+
+          <div class="now-card reveal">
+            <div class="now-head"><span class="live-dot"></span> NOW · 2026.12</div>
+            <ul class="now-list">
+              <li><b>ZakChat</b><span>0.1.2 · 线上</span></li>
+              <li><b>ZakMusic</b><span>开发中</span></li>
+              <li><b>ZakTodo</b><span>开发中</span></li>
+            </ul>
+          </div>
+
+          <div class="about-links reveal">
+            <a class="social-link" href="https://github.com/EasonTechno" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>GitHub <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <a class="social-link" href="https://gitee.com/EasonZYC" target="_blank" rel="noopener noreferrer">Gitee <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <a class="social-link" href="mailto:2012952041@qq.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>Email <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-lines" aria-hidden="true"></div>
+          <svg class="contact-star" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spark"></use></svg>
+          <p class="section-index contact-index">04 / CONTACT</p>
+          <h2>有想法，<br class="mobile-break"><span class="serif">就聊聊。</span></h2>
+          <div class="contact-actions">
+            <a class="btn btn-ink btn-lg" href="mailto:2012952041@qq.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>2012952041@qq.com <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <button class="btn btn-outline-dark btn-lg" type="button" data-copy-email data-email="2012952041@qq.com"><svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg><span>复制邮箱</span></button>
+          </div>
+          <div class="contact-foot">
+            <a href="https://github.com/EasonTechno" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://gitee.com/EasonZYC" target="_blank" rel="noopener noreferrer">Gitee ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand" href="#top" aria-label="回到顶部">
+          <img class="brand-mark" src="/assets/avatar.jpg" alt="" width="34" height="34">
+          <span class="brand-name">imnzak</span>
+        </a>
+        <nav class="footer-nav" aria-label="页脚导航">
+          <a href="#products">产品</a>
+          <a href="#stack">矩阵</a>
+          <a href="#about">关于</a>
+          <a href="#contact">联系</a>
+          <a href="https://github.com/EasonTechno" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </nav>
+        <a class="to-top" href="#top">回到顶部 <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+      </div>
+      <div class="footer-giant" aria-hidden="true">imnzak</div>
+      <div class="footer-bottom">
+        <span>© 2026 Eason · imnzak.cn</span>
+        <span>归档：InstaBox · ZakAgent</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

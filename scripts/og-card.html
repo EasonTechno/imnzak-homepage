@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>imnzak OG card</title>
+<style>
+  @font-face {
+    font-family: "Manrope";
+    src: url("../assets/fonts/manrope-latin.woff2") format("woff2");
+    font-weight: 400 800;
+  }
+  @font-face {
+    font-family: "Instrument Serif";
+    src: url("../assets/fonts/instrument-serif-latin.woff2") format("woff2");
+    font-weight: 400;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    font-family: "Manrope", "PingFang SC", sans-serif;
+    background: #0e1410;
+    color: #f2efe6;
+    position: relative;
+    padding: 56px 64px 48px;
+    display: flex;
+    flex-direction: column;
+  }
+  .bg-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(242,239,230,.055) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(242,239,230,.055) 1px, transparent 1px);
+    background-size: 64px 64px;
+    mask-image: radial-gradient(ellipse at 30% 20%, black, transparent 78%);
+  }
+  .orb { position: absolute; border-radius: 50%; filter: blur(22px); }
+  .orb-a { width: 520px; height: 520px; right: -140px; top: -220px; background: radial-gradient(circle, rgba(255,117,79,.55), transparent 66%); opacity: .6; }
+  .orb-b { width: 460px; height: 460px; left: -180px; bottom: -230px; background: radial-gradient(circle, rgba(129,151,255,.45), transparent 66%); opacity: .55; }
+  .orb-c { width: 380px; height: 380px; right: 260px; bottom: -220px; background: radial-gradient(circle, rgba(78,201,154,.38), transparent 66%); opacity: .55; }
+  .top { position: relative; display: flex; align-items: center; justify-content: space-between; }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .mark { width: 46px; height: 46px; border-radius: 13px; box-shadow: 0 4px 14px rgba(0,0,0,.35); }
+  .brand-name { font-size: 26px; font-weight: 800; letter-spacing: -.05em; }
+  .brand-sub { padding-left: 12px; border-left: 1px solid rgba(242,239,230,.25); font-family: ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: .14em; color: #9da69b; }
+  .url { font-family: ui-monospace, Menlo, monospace; font-size: 13px; letter-spacing: .08em; color: #9da69b; }
+  .body { position: relative; display: grid; grid-template-columns: 1fr 392px; gap: 36px; flex: 1; align-items: center; padding-top: 18px; }
+  .eyebrow { display: flex; align-items: center; gap: 12px; font-family: ui-monospace, Menlo, monospace; font-size: 11px; font-weight: 600; letter-spacing: .16em; color: #9da69b; margin-bottom: 22px; }
+  .eyebrow::before { content: ""; width: 28px; height: 1px; background: #f2efe6; }
+  h1 { margin: 0; font-size: 76px; line-height: 1.04; letter-spacing: -.055em; font-weight: 800; }
+  h1 .serif { display: block; font-family: "Instrument Serif", "Songti SC", serif; font-weight: 400; font-size: 1.08em; letter-spacing: -.03em; line-height: .96; margin-top: 2px; }
+  h1 .dot { color: #ff754f; }
+  .sub { margin: 22px 0 0; max-width: 560px; font-size: 18px; line-height: 1.7; color: #c4c3b7; }
+  .profile { display: flex; align-items: center; gap: 12px; margin-top: 26px; font-family: ui-monospace, Menlo, monospace; font-size: 10px; letter-spacing: .07em; color: #9da69b; }
+  .profile img { width: 34px; height: 34px; border-radius: 9px; image-rendering: pixelated; border: 1px solid rgba(242,239,230,.2); }
+  .card { border: 1px solid rgba(242,239,230,.14); border-radius: 26px; background: rgba(255,255,255,.055); backdrop-filter: blur(14px); padding: 22px; box-shadow: 0 30px 70px -30px rgba(0,0,0,.8); }
+  .card-head { display: flex; justify-content: space-between; align-items: center; padding-bottom: 14px; font-family: ui-monospace, Menlo, monospace; font-size: 9px; letter-spacing: .12em; color: #9da69b; }
+  .row { display: grid; grid-template-columns: 54px 1fr; gap: 10px; padding: 14px 0; border-top: 1px solid rgba(242,239,230,.11); }
+  .rk { font-family: ui-monospace, Menlo, monospace; font-size: 8px; font-weight: 600; line-height: 1.4; letter-spacing: .08em; color: #9da69b; }
+  .rk b { display: block; margin-bottom: 3px; font-family: "Instrument Serif", serif; font-size: 18px; font-weight: 400; }
+  .row.user .rk b { color: #ff7a52; } .row.dev .rk b { color: #8ea3ff; } .row.comp .rk b { color: #50d2a3; }
+  .nodes { display: flex; flex-wrap: wrap; gap: 6px; }
+  .node { display: inline-flex; align-items: center; gap: 6px; padding: 7px 10px; border-radius: 10px; border: 1px solid rgba(242,239,230,.14); background: rgba(255,255,255,.045); font-size: 12.5px; font-weight: 700; }
+  .node img { width: 19px; height: 19px; flex: none; border-radius: 6px; }
+  .node small { font-family: ui-monospace, Menlo, monospace; font-size: 7.5px; color: #9da69b; letter-spacing: .04em; }
+  .node.wide { flex: 1; justify-content: space-between; }
+  .d { width: 6px; height: 6px; border-radius: 50%; flex: none; }
+  .live { background: #50d2a3; } .soon { border: 1.5px solid #ff7a52; } .prev { background: #8ea3ff; }
+  .card-foot { border-top: 1px solid rgba(242,239,230,.11); padding-top: 14px; display: flex; flex-wrap: wrap; gap: 5px; }
+  .card-foot span { font-family: ui-monospace, Menlo, monospace; font-size: 8px; padding: 4px 7px; border-radius: 6px; border: 1px solid rgba(242,239,230,.13); color: #c4c3b7; }
+  .bottom { position: relative; display: flex; justify-content: space-between; align-items: center; padding-top: 14px; border-top: 1px solid rgba(242,239,230,.1); font-family: ui-monospace, Menlo, monospace; font-size: 10px; letter-spacing: .07em; color: #9da69b; }
+  .bottom strong { color: #f2efe6; font-weight: 600; }
+</style>
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="orb orb-a"></div>
+  <div class="orb orb-b"></div>
+  <div class="orb orb-c"></div>
+
+  <header class="top">
+    <div class="brand">
+      <img class="mark" src="../assets/avatar.jpg" alt="">
+      <span class="brand-name">imnzak</span>
+      <span class="brand-sub">EASON</span>
+    </div>
+    <span class="url">IMNZAK.CN</span>
+  </header>
+
+  <main class="body">
+    <div>
+      <div class="eyebrow">EASON · INDEPENDENT DEVELOPER</div>
+      <h1>把复杂的系统，<span class="serif">做成简单的日常<span class="dot">。</span></span></h1>
+      <p class="sub">Eason（EasonTechno / EasonZYC），独立开发者。</p>
+      <div class="profile">
+        <img src="../assets/avatar.jpg" alt="">
+        <span>EASON / EASONTECHNO / EASONZYC</span>
+      </div>
+    </div>
+
+    <aside class="card">
+      <div class="card-head"><span>PRODUCT MATRIX</span><span>01 — 06</span></div>
+      <div class="row user">
+        <div class="rk"><b>01</b>USER<br>日常</div>
+        <div class="nodes">
+          <span class="node"><img src="../assets/icons/zakchat.png" alt=""><i class="d live"></i>ZakChat</span>
+          <span class="node"><img src="../assets/icons/zaktodo.svg" alt=""><i class="d soon"></i>ZakTodo</span>
+          <span class="node"><img src="../assets/icons/zakmusic.png" alt=""><i class="d soon"></i>ZakMusic</span>
+        </div>
+      </div>
+      <div class="row dev">
+        <div class="rk"><b>02</b>DEV<br>开发者</div>
+        <div class="nodes">
+          <span class="node wide"><span><img src="../assets/icons/linkerframe.svg" alt=""><i class="d prev"></i> LinkerFrame</span><small>BACKEND → IR → UI</small></span>
+        </div>
+      </div>
+      <div class="row comp">
+        <div class="rk"><b>03</b>COMPETE<br>竞赛</div>
+        <div class="nodes">
+          <span class="node"><img src="../assets/icons/usaco-aker.png" alt=""><i class="d soon"></i>USACO AKer</span>
+          <span class="node"><img src="../assets/icons/usaco-cert.png" alt=""><i class="d live"></i>USACO Cert</span>
+        </div>
+      </div>
+      <div class="card-foot"><span>mochi</span><span>Rust</span><span>Compose</span><span>Electron</span><span>TypeScript</span></div>
+    </aside>
+  </main>
+
+  <footer class="bottom">
+    <span><strong>6 products · 3 layers · 1 substrate</strong></span>
+    <span>ZakChat 0.1.2 live · LinkerFrame early preview · USACO Cert live</span>
+  </footer>
+</body>
+</html>
