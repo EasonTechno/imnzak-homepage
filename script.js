@@ -110,6 +110,17 @@
       }
     });
 
+    // Safety net for fast scrolls / anchor jumps: never leave content hidden
+    // once it is already inside or above the viewport.
+    if (!reduceMotion.matches) {
+      const viewportBottom = window.innerHeight * 0.98;
+      $$('.reveal:not(.is-visible)').forEach((el) => {
+        if (el.getBoundingClientRect().top < viewportBottom) {
+          el.classList.add('is-visible');
+        }
+      });
+    }
+
     scrollTicking = false;
   }
 
